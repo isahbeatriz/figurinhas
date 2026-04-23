@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(180deg, #009c3b, #002776);
+    color: white;
+}
+
+/* LOGIN */
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background: #002776;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-box input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 80%;
+}
+
+.login-box button {
+    padding: 10px;
+    background: #ffdf00;
+    border: none;
+    cursor: pointer;
+}
+
+/* MENU */
+.menu {
+    width: 200px;
+    height: 100vh;
+    background: #013220;
+    position: fixed;
+    padding: 20px;
+}
+
+.menu a {
+    display: block;
+    margin: 10px 0;
+    color: white;
+    text-decoration: none;
+}
+
+/* CONTEÚDO */
+.conteudo {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+/* CARDS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #002776;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+}
+
+/* TAGS */
+.tag {
+    background: green;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.repetida {
+    background: orange;
+}
+
+/* LISTA */
+.lista li {
+    margin: 10px 0;
+}
+
+/* TROCAS */
+.troca-box {
+    background: #002776;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+/* HOME */
+.cards-home {
+    display: flex;
+    gap: 20px;
+}
+
+.card-home {
+    background: #ffdf00;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* PERFIL */
+.perfil-img {
+    border-radius: 50%;
+}
